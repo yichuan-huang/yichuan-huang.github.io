@@ -51,6 +51,27 @@ Experience
   * Discretised CarRacing's continuous action space, then implemented and trained a Deep Q-Network (DQN) agent that reached a peak mean reward of nearly 900.
   * Built a multimodal image retrieval workflow with Claude Sonnet 3. It matches user queries against model-generated image descriptions to retrieve and filter images.
 
+Selected Projects
+======
+* **AirWrite (Programming Robots through Gesture Recognition)**, Individual Final-Year Project, University of Nottingham, 2026--Present
+  * Built a Python backend with FastAPI and a React workbench for capturing ordered drawing strokes from an RGB camera. A calibrated thumb–index pinch controls pen state, and the fingertip midpoint traces each stroke.
+  * Implemented timestamped capture, offline replay, and scoring for pen-state events. Compared hand trackers and stroke smoothing on recorded clips. A 23.5 s development run at 720p reached a median tracking rate of 30.1 fps.
+  * The next milestones are evaluation on held-out recordings and reproducing captured drawings in robot simulation.
+
+* **Two-Switch Forward Converter**, Energy Conditioning Group Design Project, 2026
+  * Built PLECS models of a two-switch forward converter with ideal components and with semiconductor losses, winding resistance, and capacitor equivalent series resistance.
+  * In non-ideal open-loop simulations, the mean output was 7.46 V at a 2 Ω load and 8.95 V at a 20 Ω load. The corresponding peak-to-peak ripple was 68 mV and 70 mV.
+  * Modelled Type I and Type III voltage control for DC and rectified AC inputs.
+
+* **Pulse Oximeter Prototype**, Electronic Systems Group Design Project, 2025--2026
+  * Designed and breadboarded the analogue signal-conditioning stage in Week 1. Used an oscilloscope to check waveforms from the red and infrared optical channels.
+  * In Week 2, implemented the CPLD clock divider and UART receive control in Quartus. Resolved a receiver timing fault during integration by replacing a counter after the shift register with a flip-flop.
+  * In Week 3, built timer-triggered dual ADC acquisition with DMA and wrote STM32 firmware. Separated the alternating red and infrared photoplethysmography samples, processed them for pulse rate and estimated SpO₂, and helped integrate the prototype.
+
+* **Autonomous Line-Following Vehicle**, Applied Electrical and Electronic Engineering Construction Project, University of Nottingham Ningbo China, 2024--2025
+  * Co-developed weighted sensor processing and PID firmware for line following with an eight-channel optical sensor. Configured speed and target settings in the Arduino interface and contributed to software for the MPU-6050 motion sensor and Bluetooth control.
+  * The team integrated Raspberry Pi and OpenCV for track and template detection and logged two successive track runs.
+
 Research Output
 ======
 * **OsteoSight: Label-Free Cell Osteogenic Fate Inference from Conventional Microscopy**

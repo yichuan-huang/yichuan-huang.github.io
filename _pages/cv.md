@@ -75,16 +75,16 @@ Selected Projects
 Research Output
 ======
 * **OsteoSight: Label-Free Cell Osteogenic Fate Inference from Conventional Microscopy**
-  * Co-author; manuscript under submission/review
+  * Co-author of a manuscript in the submission and review process.
 
 Awards
 ======
 * **Scholarships**, University of Nottingham Ningbo China
-  * University Academic Excellence Scholarship Winner (Provost's Scholarship), 2023--2024 and 2024--2025
+  * University Academic Excellence Scholarship (Provost's Scholarship), 2023--2024 and 2024--2025
   * Zhejiang Provincial Scholarship, 2024
 
 Skills
 ======
 * **Languages & Tools**: Python, C/C++, MATLAB/Simulink, CMake, Git, Linux/Shell, Docker
-* **AI Engineering**: PyTorch, Computer Vision, LLM Integration (APIs/Prompting), Applied Reinforcement Learning, NumPy, Pandas, Matplotlib, Scikit-learn, XGBoost
+* **AI Engineering**: PyTorch, Computer Vision, LLM Integration (APIs/Prompting), Applied Reinforcement Learning, NumPy, pandas, Matplotlib, scikit-learn, XGBoost
 * **Embedded & Robotics**: STM32, ROS, Raspberry Pi, Arduino, LTspice, FPGA (Verilog), PID Control, MuJoCo

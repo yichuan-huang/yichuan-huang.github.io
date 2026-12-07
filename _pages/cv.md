@@ -54,23 +54,23 @@ Experience
 Selected Projects
 ======
 * **AirWrite (Programming Robots through Gesture Recognition)**, Individual Final-Year Project, University of Nottingham, 2026--Present
-  * Built a Python backend with FastAPI and a React workbench for capturing ordered drawing strokes from an RGB camera. A calibrated thumb–index pinch controls pen state, and the fingertip midpoint traces each stroke.
-  * Implemented timestamped capture, offline replay, and scoring for pen-state events. Compared hand trackers and stroke smoothing on recorded clips. A 23.5 s development run at 720p reached a median tracking rate of 30.1 fps.
-  * The next milestones are evaluation on held-out recordings and reproducing captured drawings in robot simulation.
+  * Developed a Python backend using FastAPI and a React interface to record ordered drawing strokes from RGB video. A calibrated thumb–index pinch determines pen state, and the midpoint between the fingertips defines the drawing position.
+  * Implemented timestamped recording, offline replay, and pen-state scoring. Compared hand trackers and smoothing methods on recorded clips. The median tracking rate was 30.1 fps in a 23.5 s development run at 720p.
+  * Planned work includes evaluation on held-out recordings and reproduction of the captured drawings in robot simulation.
 
 * **Two-Switch Forward Converter**, Energy Conditioning Group Design Project, 2026
-  * Built PLECS models of a two-switch forward converter with ideal components and with semiconductor losses, winding resistance, and capacitor equivalent series resistance.
-  * In non-ideal open-loop simulations, the mean output was 7.46 V at a 2 Ω load and 8.95 V at a 20 Ω load. The corresponding peak-to-peak ripple was 68 mV and 70 mV.
-  * Modelled Type I and Type III voltage control for DC and rectified AC inputs.
+  * Developed ideal and non-ideal PLECS models of a two-switch forward converter. The non-ideal model included semiconductor conduction losses, winding resistance, and capacitor equivalent series resistance.
+  * Non-ideal open-loop simulations yielded mean output voltages of 7.46 V at 2 Ω and 8.95 V at 20 Ω. The corresponding peak-to-peak ripple was 68 mV and 70 mV, respectively.
+  * Modelled Type I and Type III voltage-loop compensation for DC and rectified AC inputs.
 
 * **Pulse Oximeter Prototype**, Electronic Systems Group Design Project, 2025--2026
-  * Designed and breadboarded the analogue signal-conditioning stage in Week 1. Used an oscilloscope to check waveforms from the red and infrared optical channels.
-  * In Week 2, implemented the CPLD clock divider and UART receive control in Quartus. Resolved a receiver timing fault during integration by replacing a counter after the shift register with a flip-flop.
-  * In Week 3, built timer-triggered dual ADC acquisition with DMA and wrote STM32 firmware. Separated the alternating red and infrared photoplethysmography samples, processed them for pulse rate and estimated SpO₂, and helped integrate the prototype.
+  * Designed and prototyped the analogue signal-conditioning circuit on a breadboard. Examined the red and infrared channel waveforms using an oscilloscope.
+  * Implemented the CPLD clock divider and UART receiver control in Quartus. Resolved a receiver timing fault during integration by replacing the counter following the shift register with a flip-flop.
+  * Implemented timer-triggered dual-ADC acquisition with DMA and developed STM32 firmware to separate alternating red and infrared photoplethysmography samples and estimate pulse rate and SpO₂. Contributed to prototype integration.
 
 * **Autonomous Line-Following Vehicle**, Applied Electrical and Electronic Engineering Construction Project, University of Nottingham Ningbo China, 2024--2025
-  * Co-developed weighted sensor processing and PID firmware for line following with an eight-channel optical sensor. Configured speed and target settings in the Arduino interface and contributed to software for the MPU-6050 motion sensor and Bluetooth control.
-  * The team integrated Raspberry Pi and OpenCV for track and template detection and logged two successive track runs.
+  * Co-developed weighted processing of eight-channel optical sensor data and PID line-following firmware. Configured Arduino speed and target settings and contributed to software for the MPU-6050 motion sensor and Bluetooth control.
+  * The team integrated a Raspberry Pi and OpenCV for track and template detection and documented two successive track runs.
 
 Research Output
 ======

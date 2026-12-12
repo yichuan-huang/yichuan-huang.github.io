@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+[Download CV (PDF)](https://raw.githubusercontent.com/yichuan-huang/Yichuan-Huang-CV/main/Yichuan-Huang-CV.pdf)
+
 Education
 ======
 * **BEng in Electrical and Electronic Engineering**, University of Nottingham, Nottingham, United Kingdom, 2025--2027
@@ -17,14 +19,14 @@ Education
 Experience
 ======
 * **Research Assistant**, Tsinghua University, Department of Automation, Beijing, China, Jul. 2026--Oct. 2026
-  * Supervisor: [Prof. Keyou You](https://www.au.tsinghua.edu.cn/en/info/1075/3331.htm)
+  * *Supervisor: Prof. [Keyou You](https://www.au.tsinghua.edu.cn/en/info/1075/3331.htm).*
   * Developed procedures for an AI-driven control agent to diagnose and classify control problems from system responses. The agent designs controllers from system descriptions written by non-experts.
   * Designed small-amplitude, reversible experiments with safety limits on inputs and states.
   * Extracted controller-relevant features from experimental responses and used them to select and tune controllers without full system identification.
   * Implemented conservative controller synthesis, interactive closed-loop simulation, and performance evaluation. Integrated these modules into a prototype for controller design and validation.
 
 * **Research Assistant (Remote)**, Tsinghua University, Department of Automation, Beijing, China, Sep. 2025--Feb. 2026
-  * Supervisor: [Prof. Keyou You](https://www.au.tsinghua.edu.cn/en/info/1075/3331.htm)
+  * *Supervisor: Prof. [Keyou You](https://www.au.tsinghua.edu.cn/en/info/1075/3331.htm).*
   * Built and debugged MuJoCo environments for autonomous harvesting and flower picking in unstructured settings, using a Franka Panda arm to simulate pick-and-place tasks.
   * Trained Soft Actor-Critic (SAC) and Truncated Quantile Critics (TQC) policies and compared training stability, robustness, and generalisation across simulated manipulation scenarios.
   * Observed catastrophic forgetting in SAC under some training configurations and analysed how the policies differed in stability and knowledge retention.
@@ -32,21 +34,21 @@ Experience
   * In the tested simulation setup, the training pipeline achieved a 100% task success rate and a cumulative reward of 25+ within about 1 million training steps.
 
 * **Visiting Undergraduate Student**, Shenzhen Research Institute of Big Data, Shenzhen, China, Jun. 2025--Aug. 2025
-  * Supervisor: [Assoc. Prof. Ruoyu Sun](https://sds.cuhk.edu.cn/en/teacher/628)
+  * *Supervisor: Assoc. Prof. [Ruoyu Sun](https://www.sribd.cn/en/teacher/934).*
   * Reviewed large language model (LLM) post-training research on synthetic continued pre-training, catastrophic forgetting during fine-tuning, and knowledge retention.
   * Studied synthetic data generation methods including EntiGraph and examined the use of the MoFo optimiser to improve knowledge retention during fine-tuning.
   * Set up local environments for open-source LLMs, including GPT-OSS, and tested deployment and inference workflows.
 
 * **Research Assistant (Onsite & Remote)**, Xi'an Jiaotong University, Bioinspired Engineering & Biomechanics Center, Xi'an, China, Jul. 2024--Jan. 2026
-  * Supervisors: [Prof. Feng Xu](https://bebc.xjtu.edu.cn/info/1053/2248.htm); [Asst. Prof. Bin Li](https://bebc.xjtu.edu.cn/info/1020/3791.htm)
+  * *Supervisors: Prof. [Feng Xu](https://faculty.xjtu.edu.cn/fengxu/zh_CN/zhym/978019/list/index.htm) and Asst. Prof. [Bin Li](https://bebc.xjtu.edu.cn/info/1020/3791.htm).*
   * Collaborated on OsteoSight, a system for label-free virtual fluorescence staining and biophysics-anchored osteogenic fate inference from conventional microscopy images.
   * Contributed to training and debugging models for a contrastive learning pipeline that reconstructs YAP, F-actin, and nuclear signals from label-free microscopy images.
   * Tested image translation and generative models for virtual staining. Compared their outputs against baselines including CycleGAN, assessing morphology preservation, geometric consistency, subcellular structure reconstruction, and visual fidelity.
-  * Co-authored the manuscript "OsteoSight: Label-Free Cell Osteogenic Fate Inference from Conventional Microscopy". The framework achieved a 90.69% F1-score for osteogenic fate inference across the tested microscopy modalities, donor age groups, and cell types. WSCON was warm-started using 156 pixel-aligned DIC–fluorescence pairs, then adapted using 2,106 unpaired wide-field phase-contrast images.
+  * Co-authored the manuscript “OsteoSight: Label-Free Cell Osteogenic Fate Inference from Conventional Microscopy”. The framework achieved a 90.69% F1-score for osteogenic fate inference across the tested microscopy modalities, donor age groups, and cell types. WSCON was warm-started using 156 pixel-aligned DIC–fluorescence pairs, then adapted using 2,106 unpaired wide-field phase-contrast images.
   * Explored biomedical image preprocessing and enhancement with generative models including Stable Diffusion and FLUX. Deployed an interactive demo on Hugging Face Spaces for image enhancement and domain adaptation experiments.
 
 * **Intern (Remote)**, University of Science and Technology of China, Hefei, China, May 2024--Jul. 2024
-  * Supervisor: Prof. Wei Sun
+  * *Supervisor: Prof. [Wei Sun](https://www.linkedin.com/in/wei-s-6058b323/).*
   * Trained and tuned a ResNet-50 image classifier that achieved over 80% accuracy.
   * Discretised CarRacing's continuous action space, then implemented and trained a Deep Q-Network (DQN) agent that reached a peak mean reward of nearly 900.
   * Built a multimodal workflow that retrieves and filters images by matching text queries against descriptions generated by Claude Sonnet 3.
@@ -54,37 +56,23 @@ Experience
 Selected Projects
 ======
 * **AirWrite (Programming Robots through Gesture Recognition)**, Individual Final-Year Project, University of Nottingham, 2026--Present
-  * Developed a Python backend using FastAPI and a React interface to record ordered drawing strokes from RGB video. A calibrated thumb–index pinch determines pen state, and the midpoint between the fingertips defines the drawing position.
-  * Implemented timestamped recording, offline replay, and pen-state scoring. Compared hand trackers and smoothing methods on recorded clips. The median tracking rate was 30.1 fps in a 23.5 s development run at 720p.
-  * Next steps are to evaluate the workbench on held-out recordings and reproduce the captured drawings in robot simulation.
-
-* **Two-Switch Forward Converter**, Energy Conditioning Group Design Project, 2026
-  * Developed ideal and non-ideal PLECS models of a two-switch forward converter. The non-ideal model included semiconductor conduction losses, winding resistance, and capacitor equivalent series resistance.
-  * Non-ideal open-loop simulations yielded a mean output voltage of 7.46 V and 68 mV of peak-to-peak ripple at 2 Ω. At 20 Ω, the mean voltage was 8.95 V and the ripple was 70 mV.
-  * Modelled Type I and Type III voltage-loop compensation for DC and rectified AC inputs.
-
-* **Pulse Oximeter Prototype**, Electronic Systems Group Design Project, 2025--2026
-  * Designed and built the analogue signal-conditioning circuit on a breadboard. Examined the red and infrared channel waveforms using an oscilloscope.
-  * Implemented the CPLD clock divider and UART receiver control in Quartus. Resolved a receiver timing fault during integration by replacing the counter following the shift register with a flip-flop.
-  * Implemented timer-triggered dual-ADC acquisition with DMA. Developed STM32 firmware that separates alternating red and infrared photoplethysmography samples to estimate pulse rate and SpO₂. Contributed to prototype integration.
-
-* **Autonomous Line-Following Vehicle**, Applied Electrical and Electronic Engineering Construction Project, University of Nottingham Ningbo China, 2024--2025
-  * Co-developed PID line-following firmware and the method for weighting data from an eight-channel optical sensor. Configured Arduino speed and target settings and contributed to software for the MPU-6050 motion sensor and Bluetooth control.
-  * The team integrated a Raspberry Pi and OpenCV for track and template detection and documented two successive track runs.
+  * *Supervisor: Prof. [Steve Greedy](https://www.nottingham.ac.uk/engineering/departments/eee/people/steve.greedy).*
+  * Implemented RGB video capture and used FAH-S hand pose estimates to recognise gestures.
+  * Compared smoothing filters and selected the One Euro filter with an exponential moving average.
 
 Research Output
 ======
 * **OsteoSight: Label-Free Cell Osteogenic Fate Inference from Conventional Microscopy**
-  * Co-author of a manuscript in the submission and review process.
+  * *Co-author of a manuscript in the submission and review process.*
 
 Awards
 ======
 * **Scholarships**, University of Nottingham Ningbo China
-  * University Academic Excellence Scholarship (Provost's Scholarship), 2023--2024 and 2024--2025
-  * Zhejiang Provincial Scholarship, 2024
+  * University Academic Excellence Scholarship (Provost's Scholarship), 2023–2024 and 2024–2025.
+  * Zhejiang Provincial Scholarship, 2024.
 
-Skills
+Technical Skills
 ======
-* **Languages & Tools**: Python, C/C++, MATLAB/Simulink, CMake, Git, Linux/Shell, Docker
-* **AI Engineering**: PyTorch, Computer Vision, LLM Integration (APIs/Prompting), Applied Reinforcement Learning, NumPy, pandas, Matplotlib, scikit-learn, XGBoost
-* **Embedded & Robotics**: STM32, ROS, Raspberry Pi, Arduino, LTspice, FPGA (Verilog), PID Control, MuJoCo
+* **Robotics & Control**: ROS, MuJoCo, STM32, Robotic Manipulation, Controller Design
+* **AI & Agents**: PyTorch, Reinforcement Learning, Computer Vision, LLM Integration
+* **Programming & Tools**: Python, C/C++, MATLAB/Simulink, Linux, Git, Docker

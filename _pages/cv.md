@@ -9,8 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (PDF)](https://raw.githubusercontent.com/yichuan-huang/Yichuan-Huang-CV/main/Yichuan-Huang-CV.pdf)
-
 Education
 ======
 * **BEng in Electrical and Electronic Engineering**, University of Nottingham, Nottingham, United Kingdom, 2025--2027
